@@ -1,4 +1,3 @@
-
 {
   "version": 1,
   "ads": "on",
@@ -9,5 +8,9 @@
   "extraRewardLevel": 4,
   "rewardedAdUnitId": "ca-app-pub-9572094181706154/9767414346",
   "bannerAdUnitId": "ca-app-pub-9572094181706154/5248429882",
-  "nativeAdUnitId": "ca-app-pub-9572094181706154/9015897461"
+  "nativeAdUnitId": "ca-app-pub-9572094181706154/9015897461",
+  "interstitial": "on",
+  "interstitialAdUnitId": "ca-app-pub-9572094181706154/9458750595",
+  "interstitialEveryLevels": 2,
+  "interstitialCooldownSeconds": 90
 }
