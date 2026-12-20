@@ -1,1 +1,13 @@
 
+{
+  "version": 1,
+  "ads": "on",
+  "rewarded": "on",
+  "homeBanner": "on",
+  "storeNative": "on",
+  "firstAdLevel": 1,
+  "extraRewardLevel": 4,
+  "rewardedAdUnitId": "ca-app-pub-9572094181706154/9767414346",
+  "bannerAdUnitId": "ca-app-pub-9572094181706154/5248429882",
+  "nativeAdUnitId": "ca-app-pub-9572094181706154/9015897461"
+}
